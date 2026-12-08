@@ -183,3 +183,4 @@ Transition out: <how / camera move>
 ## Shared elements
 <recurring motifs, e.g. axes persist between acts; yellow = focus everywhere>
 ```
+

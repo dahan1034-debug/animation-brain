@@ -46,7 +46,7 @@ self.add(num)
 self.play(tracker.animate.set_value(9.0), run_time=2)  # digits roll
 ```
 
-Escaping rules for MathTex strings: always raw strings `r"..."`; literal brace in LaTeX is
+Escaping rules for MathTex strings: always raw strings `r"..."; literal brace in LaTeX is
 `\\{`. Unicode symbols inside MathTex fail - use LaTeX commands (`\\to`, `\\pi`, `\\leq`).
 
 ## Geometry essentials
@@ -284,3 +284,4 @@ def construct(self):
 
 One rendered class = one mp4 with chapters = the deliverable. This is why the default
 architecture avoids stitching entirely.
+
