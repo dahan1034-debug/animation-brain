@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "blender-mcp": {
+      "command": "uvx",
+      "args": ["blender-mcp-ultra"],
+      "env": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      }
+    },
+    "sozai": {
+      "command": "python",
+      "args": ["-m", "sozai_search_mcp"]
+    }
+  }
+}
