@@ -143,7 +143,7 @@ ffmpeg -y -framerate <fps> -i <slug>/frames/%06d.png -c:v libx264 -pix_fmt yuv42
 
 Take `<fps>` from the scene's `__meta`. Prefer the shared recipe in
 `shared/ffmpeg/README.md` over inventing flags. Post passes (bloom via
-`EffectComposer`) go on for finals only — drafts render plain.
+EffectComposer) go on for finals only — drafts render plain.
 
 ## Phase 5: Deliver
 
