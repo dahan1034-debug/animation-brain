@@ -1,2 +1,91 @@
 # animation-brain
-An open, structured "animation brain": agent constitution, skills, and knowledge library that turns an AI agent into a full motion-graphics studio.
+
+**مستودع واحد ينظّم "عقل" وكيل الذكاء الاصطناعي ليصبح مدير رسوم متحركة: دستور + مهارات + مكتبة معرفة + فهرس أصول.**
+
+هذا المستودع ليس مشروع فيديو، بل **البنية التحتية** لكل فيديو. عند فتحه في وكيل برمجة يدعم `AGENTS.md` (Freebuff / Claude Code / OpenCode وغيرها)، يقوم الوكيل بتحميل الدستور والمهارات تلقائياً، ويصبح قادراً على:
+
+- تخطيط مشهد متحرك بمنطق مدير فني (فكرة عاطفية → وضعيات أساسية → توقيت).
+- جلب أصول CC0 من مكتبات مفتوحة بدلاً من رسم كل شيء من الصفر.
+- التحريك عبر Blender من خلال خادم MCP.
+- نقد عمله قبل التسليم وكتابة تقرير نقد إلزامي.
+
+---
+
+## البنية
+
+```
+animation-brain/
+├── AGENTS.md                 ← دستور الوكيل (يُحمّل تلقائياً من جذر المشروع)
+├── README.md                 ← هذا الملف
+├── SETUP.md                  ← تثبيت الأدوات اليدوي (Blender MCP + Sozai)
+├── CREDITS.md                ← مصادر المهارات المستوردة وتراخيصها
+├── .agents/
+│   ├── mcp.json              ← تعريف خوادم MCP (blender-mcp, sozai)
+│   └── skills/
+│       ├── motion-director/  ← توجيه الحركة والسرد (مخصص)
+│       ├── asset-pipeline/   ← جلب الأصول وترخيصها (مخصص)
+│       ├── shot-critic/      ← النقد الإلزامي بعد التحريك (مخصص)
+│       ├── animation-principles/ ← مستورد: مبادئ ديزني الاثنا عشر
+│       ├── manim/            ← مستورد: فيديوهات شرح رياضيات/علوم
+│       ├── threejs/          ← مستورد: موشن جرافيك ثلاثي الأبعاد على GPU
+│       └── remotion/         ← مستورد: فيديو مبني على React
+├── knowledge/                ← المكتبة النظرية (4 ملفات)
+├── library/asset-index.md    ← فهرس مصادر الأصول وتراخيصها
+└── projects/                 ← مشاريعك (كل مشروع في مجلد)
+```
+
+---
+
+## البدء السريع
+
+1. **افتح المستودع في وكيل يدعم AGENTS.md.** سيقرأ `AGENTS.md` والمهارات تلقائياً.
+2. **ثبّت الأدوات** حسب `SETUP.md` (Blender + إضافة blender-mcp-ultra + sozai-search-mcp).
+3. **اطلب فيديو:**
+   > "اصنع فيديو 10 ثوانٍ يشرح فكرة أن التمركز حول المستخدم يقلل الاحتكاك. النبرة: هادئة وواثقة."
+4. الوكيل سيمر بالمراحل: خطة → أصول → تحريك أولي → نقد → تحسين → تسليم، وكلها موثقة داخل `projects/<name>/`.
+
+---
+
+## ما يميز هذا المستودع
+
+- **الدستور يُفرض، لا يُقترح:** AGENTS.md يحدد تسلسلاً إلزامياً ويمنع التسليم دون تقرير نقد.
+- **المعرفة محلية:** الوكيل يقرأ المبادئ من `knowledge/` لا من ذاكرته.
+- **الأصول موثقة:** كل أصل له ترخيص مسجّل في `CREDITS.md` الخاص بمشروعه.
+- **قابل للتوسع:** أضف مهارة جديدة في `.agents/skills/<name>/SKILL.md`، وفهرس أصول جديد في `library/asset-index.md`.
+
+---
+
+## المهارات المستوردة (المصادر)
+
+| المهارة | المستودع الأصلي | الترخيص | ملاحظة |
+|---|---|---|---|
+| `animation-principles` | [dylantarre/animation-principles](https://github.com/dylantarre/animation-principles) — مهارة `universal-fallback` | MIT | نُسخت حرفياً كما هي؛ غيّرنا اسم المجلد فقط |
+| `manim` | [Hmzbo/animation-skills](https://github.com/Hmzbo/animation-skills) — `skills/oss/manim` | MIT | نسخة كاملة مع المراجع والسكربتات |
+| `threejs` | [Hmzbo/animation-skills](https://github.com/Hmzbo/animation-skills) — `skills/oss/threejs` | MIT | نسخة كاملة |
+| `remotion` | [Hmzbo/animation-skills](https://github.com/Hmzbo/animation-skills) — `skills/source-available/remotion` | Remotion License (Source-available) | **ليست مفتوحة المصدر بالكامل — راجع الترخيص قبل الاستخدام التجاري** |
+
+**تحذير ترخيص:** `remotion` (و`gsap-motion` في المستودع الأصلي) ليست مفتوحة المصدر بالكامل. للاستخدام الشخصي والتعلم يمكن استخدامها بحرية، وللاستخدام التجاري راجع شروط كل مشروع على صفحته. لم نستورد `gsap-motion` ولا `wgpu-shaders` ولا `motion-canvas` لتقليل سطح الترخيص؛ يمكن إضافتها بنفس الطريقة عند الحاجة.
+
+المراجع الكاملة (روابط، نسخ commits) في [CREDITS.md](CREDITS.md).
+
+---
+
+## كيف يبدو مشروع واحد
+
+```
+projects/friction-explainer/
+├── plan.md        ← الفكرة العاطفية + 3 وضعيات + التوقيت + Shot List
+├── critique.md    ← 3 نقاط قوة + تحسينان مع اقتراح تقني
+├── CREDITS.md     ← كل أصل وترخيصه
+├── README.md      ← وصف المشروع وإعادة إنتاجه
+├── storyboard/
+├── assets/
+├── scenes/
+└── renders/       ← animatic.mp4, blocking.mp4, final.mp4
+```
+
+---
+
+## الترخيص والاستخدام
+
+المحتوى المكتوب في هذا المستودع (AGENTS.md، المهارات المخصصة، `knowledge/`، `library/`) متاح للاستخدام والتعديل بحرية مع الإشارة إلى المصدر. المهارات المستوردة تبقى تحت تراخيصها الأصلية كما هو موضح أعلاه وفي `CREDITS.md`.
