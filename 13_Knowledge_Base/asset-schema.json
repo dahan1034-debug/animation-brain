@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Studio asset metadata",
+  "type": "object",
+  "required": ["id", "source", "license", "dimensions", "colors", "emotion", "motion", "suggested_use", "tags", "sha256", "production_allowed"],
+  "properties": {
+    "id": {"type": "string"}, "source": {"type": "string"}, "license": {"type": "string"},
+    "dimensions": {"type": ["object", "null"], "properties": {"width": {"type": "integer"}, "height": {"type": "integer"}, "duration": {"type": ["number", "null"]}}},
+    "colors": {"type": "array", "items": {"type": "string"}}, "emotion": {"type": "array", "items": {"type": "string"}},
+    "motion": {"type": "string"}, "suggested_use": {"type": "string"}, "tags": {"type": "array", "items": {"type": "string"}},
+    "sha256": {"type": ["string", "null"]}, "production_allowed": {"type": "boolean"}, "evidence": {"type": "string"}
+  },
+  "additionalProperties": true
+}

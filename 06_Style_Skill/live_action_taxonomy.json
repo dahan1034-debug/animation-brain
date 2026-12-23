@@ -1,0 +1,20 @@
+{
+  "status": "taxonomy only; no channel live-action footage verified",
+  "categories": [
+    {"id":"face","name":"Face / expression","emotion":["anxiety","confidence","focus"],"suggested_use":"emotional beat; close-up","license_required":true},
+    {"id":"hand","name":"Hand / action","emotion":["action","hesitation"],"suggested_use":"start, write, switch, phone down","license_required":true},
+    {"id":"shadow","name":"Shadow / silhouette","emotion":["isolation","inner conflict"],"suggested_use":"symbolic transition","license_required":true},
+    {"id":"mirror","name":"Mirror / identity","emotion":["identity","self-reflection"],"suggested_use":"before-after metaphor","license_required":true},
+    {"id":"city","name":"City / environment","emotion":["pressure","ambition"],"suggested_use":"context and scale","license_required":true},
+    {"id":"office","name":"Office / desk","emotion":["focus","routine"],"suggested_use":"work and micro-action","license_required":true},
+    {"id":"nature","name":"Nature / outdoor","emotion":["calm","reset"],"suggested_use":"breathing room and contrast","license_required":true},
+    {"id":"sport","name":"Sport / training","emotion":["discipline","effort"],"suggested_use":"physical metaphor","license_required":true},
+    {"id":"writing","name":"Writing / notebook","emotion":["clarity","commitment"],"suggested_use":"action and planning","license_required":true},
+    {"id":"walking","name":"Walking / movement","emotion":["momentum","change"],"suggested_use":"transition and progress","license_required":true},
+    {"id":"conflict","name":"Conflict / inner struggle","emotion":["fear","hesitation"],"suggested_use":"obstacle before switch","license_required":true},
+    {"id":"success","name":"Success / completion","emotion":["confidence","reward"],"suggested_use":"payoff without exaggeration","license_required":true},
+    {"id":"failure","name":"Failure / setback","emotion":["frustration","learning"],"suggested_use":"contrast and lesson","license_required":true},
+    {"id":"isolation","name":"Isolation / solitude","emotion":["loneliness","focus"],"suggested_use":"quiet build phase","license_required":true},
+    {"id":"focus","name":"Focus / deep work","emotion":["attention","discipline"],"suggested_use":"one clear action","license_required":true}
+  ]
+}

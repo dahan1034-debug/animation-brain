@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-23",
+  "tool": "yt-dlp 2026.12.12",
+  "command": "yt-dlp --socket-timeout 8 --retries 0 --ignore-config --simulate --flat-playlist --playlist-end 5 https://www.youtube.com/@officialrelentx/videos",
+  "returncode": 1,
+  "error": "TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+  "raw_videos_downloaded": 0,
+  "fallback": "Arena fetch_page provided public channel listing and transcripts; import user-provided files for frame analysis."
+}

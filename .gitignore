@@ -1,0 +1,15 @@
+.venv/
+.arena/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+image-search/
+/02_Raw_Videos/*
+!/02_Raw_Videos/.gitkeep
+!/02_Raw_Videos/README.md
+/03_Frames_ContactSheets/frames/
+/04_Transcripts_Audio/audio/
+/12_Tools/.cache/
+/15_Experiments_Pilot/temp/
+/projects/relentx-pilot/renders/work/

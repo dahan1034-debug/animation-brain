@@ -1,0 +1,7 @@
+{
+  "status": "proposed editorial thresholds, not channel benchmarks",
+  "idea_score": {"proceed_at":80,"revise_at":60,"reject_below":60},
+  "performance": {"retention_review_below":0.30,"ctr_review_below":0.02,"note":"Optional metrics only; never invented without analytics."},
+  "cost": {"default_budget":100,"currency":"relative production units","note":"Budget is a planning assumption; no monetary claim."},
+  "gates": ["source evidence","license clearance","visual consistency","QA passed","explicit user approval before publication"]
+}

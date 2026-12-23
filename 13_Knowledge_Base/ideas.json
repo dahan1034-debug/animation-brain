@@ -1,0 +1,18 @@
+{
+  "status": "editorial hypotheses; not performance data",
+  "scoring": {"scale": "1-5", "weights": {"clarity":20,"psychological":20,"visual":15,"hook":15,"retention":15,"originality":10,"consistency":5}},
+  "ideas": [
+    {"id":"I01","title":"The Two-Minute Switch","axis":"procrastination / action","format":"symbolic transformation","scores":{"clarity":5,"psychological":5,"visual":5,"hook":5,"retention":4,"originality":4,"consistency":4},"score":94,"status":"pilot"},
+    {"id":"I02","title":"The 3-Second Gap Between Intention and Action","axis":"habits / focus","format":"contrast","scores":{"clarity":5,"psychological":4,"visual":4,"hook":4,"retention":4,"originality":3,"consistency":4},"score":82},
+    {"id":"I03","title":"Why Your Phone Wins the First Minute","axis":"phone addiction / attention","format":"surprising question","scores":{"clarity":5,"psychological":4,"visual":5,"hook":5,"retention":4,"originality":3,"consistency":4},"score":88},
+    {"id":"I04","title":"One Small Win Before Breakfast","axis":"routine / discipline","format":"micro-action","scores":{"clarity":5,"psychological":4,"visual":4,"hook":4,"retention":4,"originality":3,"consistency":4},"score":82},
+    {"id":"I05","title":"The Cost of an Unfinished Decision","axis":"inner conflict / identity","format":"thought experiment","scores":{"clarity":4,"psychological":5,"visual":4,"hook":4,"retention":4,"originality":4,"consistency":4},"score":84},
+    {"id":"I06","title":"Build a Room That Makes Focus Easier","axis":"environment / systems","format":"before-after","scores":{"clarity":5,"psychological":4,"visual":5,"hook":4,"retention":4,"originality":3,"consistency":4},"score":85},
+    {"id":"I07","title":"The Difference Between a Plan and a Trigger","axis":"habits / systems","format":"comparison","scores":{"clarity":5,"psychological":4,"visual":4,"hook":4,"retention":4,"originality":4,"consistency":4},"score":84},
+    {"id":"I08","title":"What Failure Can Teach You in 60 Seconds","axis":"failure / learning","format":"warning","scores":{"clarity":4,"psychological":5,"visual":4,"hook":5,"retention":4,"originality":3,"consistency":4},"score":85},
+    {"id":"I09","title":"The Quiet Power of Removing One Distraction","axis":"focus / subtraction","format":"symbolic transformation","scores":{"clarity":5,"psychological":4,"visual":5,"hook":4,"retention":4,"originality":4,"consistency":4},"score":87},
+    {"id":"I10","title":"A Promise You Can Actually Keep","axis":"identity / discipline","format":"common mistake","scores":{"clarity":5,"psychological":4,"visual":4,"hook":4,"retention":4,"originality":4,"consistency":4},"score":84},
+    {"id":"I11","title":"The First Page Is Not the Whole Book","axis":"learning / anxiety","format":"symbolic story","scores":{"clarity":5,"psychological":4,"visual":5,"hook":4,"retention":4,"originality":4,"consistency":4},"score":87},
+    {"id":"I12","title":"Why Rest Needs a Boundary","axis":"productivity / recovery","format":"unexpected fact","scores":{"clarity":4,"psychological":4,"visual":4,"hook":4,"retention":4,"originality":4,"consistency":4},"score":80}
+  ]
+}

@@ -1,0 +1,20 @@
+# Python 3.11+. Install: python3 -m venv .venv && .venv/bin/pip install -r 12_Tools/requirements.txt
+# The final command restores the headless OpenCV shared module if a GUI dependency overlaps it.
+yt-dlp==2026.12.12
+imageio-ffmpeg==0.8.2
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+pandas==3.1.2
+Pillow==13.0.0
+scenedetect==0.7.4
+beautifulsoup4==4.15.0
+requests==2.34.2
+playwright==1.66.1
+pytesseract==0.3.13
+rapidocr-onnxruntime==1.4.4
+faster-whisper==1.2.1
+pymediainfo==8.0.0
+espeakng-loader==0.2.4
+pytest==9.2.0
+# PyPI did not publish this package when checked; install from the pinned GitHub tag separately.
+# sozai-search-mcp @ git+https://github.com/kanaworksai-hue/sozai-search-mcp.git@v0.3.0

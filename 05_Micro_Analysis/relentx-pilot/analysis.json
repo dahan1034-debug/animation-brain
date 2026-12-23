@@ -1,0 +1,6421 @@
+{
+  "id": "relentx-pilot",
+  "source": "projects/relentx-pilot/renders/final.mp4",
+  "analyzed_at": "2026-12-23T20:30:31+00:00",
+  "interval": 0.5,
+  "duration_analyzed": 45.0,
+  "metadata": {
+    "path": "projects/relentx-pilot/renders/final.mp4",
+    "duration": 45.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 1,
+    "sample_rate": 48000,
+    "orientation": "horizontal",
+    "probe_backend": "PyAV"
+  },
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 3.5,
+      "end": 8.0,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 8.0,
+      "end": 15.0,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 15.0,
+      "end": 22.0,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 22.0,
+      "end": 30.0,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "method": "OpenCV-dip-or-hard-cut-candidate"
+    },
+    {
+      "start": 38.0,
+      "end": 45.0,
+      "method": "end"
+    }
+  ],
+  "frames": [
+    {
+      "time": 0.0,
+      "frame": 0,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000000.jpg",
+      "brightness": 22.05,
+      "contrast_std": 34.22,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#E24A55",
+          "rgb": [
+            226,
+            74,
+            85
+          ],
+          "hsl": [
+            355.7,
+            72.4,
+            58.8
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#E5E7E5",
+          "rgb": [
+            229,
+            231,
+            229
+          ],
+          "hsl": [
+            120.0,
+            4.0,
+            90.2
+          ],
+          "share": 0.018
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELDNOTES/001",
+          "confidence": 0.967,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45 SEC·ORIGINALPILOT",
+          "confidence": 0.957,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1833,
+              67
+            ],
+            [
+              1833,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "YOUDON'TNEED",
+          "confidence": 0.977,
+          "box": [
+            [
+              72,
+              294
+            ],
+            [
+              679,
+              294
+            ],
+            [
+              679,
+              396
+            ],
+            [
+              72,
+              396
+            ]
+          ]
+        },
+        {
+          "text": "A PERFECT START",
+          "confidence": 0.918,
+          "box": [
+            [
+              70,
+              419
+            ],
+            [
+              740,
+              419
+            ],
+            [
+              740,
+              521
+            ],
+            [
+              70,
+              521
+            ]
+          ]
+        },
+        {
+          "text": "You don't need a perfect start.",
+          "confidence": 0.971,
+          "box": [
+            [
+              113,
+              907
+            ],
+            [
+              637,
+              909
+            ],
+            [
+              637,
+              942
+            ],
+            [
+              113,
+              940
+            ]
+          ]
+        },
+        {
+          "text": "00:00/00:45",
+          "confidence": 0.988,
+          "box": [
+            [
+              1679,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1679,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THE TWO-MINUTE SWITCH",
+          "confidence": 0.949,
+          "box": [
+            [
+              113,
+              1002
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              113,
+              1024
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.986,
+          "box": [
+            [
+              1584,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1584,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 0.5,
+      "frame": 12,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000012.jpg",
+      "brightness": 22.04,
+      "contrast_std": 34.25,
+      "motion_mean_abs": 6.72,
+      "motion_changed_pixels": 0.045,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.958
+        },
+        {
+          "hex": "#C74F59",
+          "rgb": [
+            199,
+            79,
+            89
+          ],
+          "hsl": [
+            355.0,
+            51.7,
+            54.5
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#F0F1EE",
+          "rgb": [
+            240,
+            241,
+            238
+          ],
+          "hsl": [
+            80.0,
+            9.7,
+            93.9
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 1.0,
+      "frame": 24,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000024.jpg",
+      "brightness": 22.03,
+      "contrast_std": 34.25,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.958
+        },
+        {
+          "hex": "#C84E58",
+          "rgb": [
+            200,
+            78,
+            88
+          ],
+          "hsl": [
+            355.1,
+            52.6,
+            54.5
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#EFF0ED",
+          "rgb": [
+            239,
+            240,
+            237
+          ],
+          "hsl": [
+            80.0,
+            9.1,
+            93.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 1.5,
+      "frame": 36,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000036.jpg",
+      "brightness": 22.05,
+      "contrast_std": 34.26,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#C94E58",
+          "rgb": [
+            201,
+            78,
+            88
+          ],
+          "hsl": [
+            355.1,
+            53.2,
+            54.7
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#EFF0ED",
+          "rgb": [
+            239,
+            240,
+            237
+          ],
+          "hsl": [
+            80.0,
+            9.1,
+            93.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 2.0,
+      "frame": 48,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000048.jpg",
+      "brightness": 22.04,
+      "contrast_std": 34.26,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#C84D58",
+          "rgb": [
+            200,
+            77,
+            88
+          ],
+          "hsl": [
+            354.6,
+            52.8,
+            54.3
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#EFF0ED",
+          "rgb": [
+            239,
+            240,
+            237
+          ],
+          "hsl": [
+            80.0,
+            9.1,
+            93.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 2.5,
+      "frame": 60,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000060.jpg",
+      "brightness": 22.06,
+      "contrast_std": 34.28,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#CA4D58",
+          "rgb": [
+            202,
+            77,
+            88
+          ],
+          "hsl": [
+            354.7,
+            54.1,
+            54.7
+          ],
+          "share": 0.026
+        },
+        {
+          "hex": "#EFF0ED",
+          "rgb": [
+            239,
+            240,
+            237
+          ],
+          "hsl": [
+            80.0,
+            9.1,
+            93.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 3.0,
+      "frame": 72,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000072.jpg",
+      "brightness": 22.04,
+      "contrast_std": 34.26,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#CA4E58",
+          "rgb": [
+            202,
+            78,
+            88
+          ],
+          "hsl": [
+            355.2,
+            53.9,
+            54.9
+          ],
+          "share": 0.026
+        },
+        {
+          "hex": "#EFF0ED",
+          "rgb": [
+            239,
+            240,
+            237
+          ],
+          "hsl": [
+            80.0,
+            9.1,
+            93.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 3.5,
+      "frame": 84,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000084.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.03,
+      "motion_mean_abs": 11.04,
+      "motion_changed_pixels": 0.056,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.993
+        },
+        {
+          "hex": "#070C16",
+          "rgb": [
+            7,
+            12,
+            22
+          ],
+          "hsl": [
+            220.0,
+            51.7,
+            5.7
+          ],
+          "share": 0.005
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.002
+        }
+      ]
+    },
+    {
+      "time": 4.0,
+      "frame": 96,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000096.jpg",
+      "brightness": 23.29,
+      "contrast_std": 42.36,
+      "motion_mean_abs": 12.26,
+      "motion_changed_pixels": 0.049,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#9B8071",
+          "rgb": [
+            155,
+            128,
+            113
+          ],
+          "hsl": [
+            21.4,
+            17.4,
+            52.5
+          ],
+          "share": 0.013
+        }
+      ]
+    },
+    {
+      "time": 4.5,
+      "frame": 108,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000108.jpg",
+      "brightness": 23.53,
+      "contrast_std": 42.91,
+      "motion_mean_abs": 0.25,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#AE8A6F",
+          "rgb": [
+            174,
+            138,
+            111
+          ],
+          "hsl": [
+            25.7,
+            28.0,
+            55.9
+          ],
+          "share": 0.014
+        }
+      ]
+    },
+    {
+      "time": 5.0,
+      "frame": 120,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000120.jpg",
+      "brightness": 23.71,
+      "contrast_std": 43.31,
+      "motion_mean_abs": 0.19,
+      "motion_changed_pixels": 0.001,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.95
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#B38E6E",
+          "rgb": [
+            179,
+            142,
+            110
+          ],
+          "hsl": [
+            27.8,
+            31.2,
+            56.7
+          ],
+          "share": 0.015
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELD NOTES/001",
+          "confidence": 0.933,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC·ORIGINALPILOT",
+          "confidence": 0.976,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1833,
+              67
+            ],
+            [
+              1833,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "MAKEIT",
+          "confidence": 0.98,
+          "box": [
+            [
+              114,
+              314
+            ],
+            [
+              433,
+              310
+            ],
+            [
+              434,
+              415
+            ],
+            [
+              115,
+              418
+            ]
+          ]
+        },
+        {
+          "text": "TWO MINUTES.",
+          "confidence": 0.94,
+          "box": [
+            [
+              110,
+              432
+            ],
+            [
+              663,
+              436
+            ],
+            [
+              662,
+              549
+            ],
+            [
+              109,
+              545
+            ]
+          ]
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.971,
+          "box": [
+            [
+              1290,
+              469
+            ],
+            [
+              1514,
+              469
+            ],
+            [
+              1514,
+              568
+            ],
+            [
+              1290,
+              568
+            ]
+          ]
+        },
+        {
+          "text": "START SMALL",
+          "confidence": 0.931,
+          "box": [
+            [
+              1307,
+              605
+            ],
+            [
+              1495,
+              605
+            ],
+            [
+              1495,
+              630
+            ],
+            [
+              1307,
+              630
+            ]
+          ]
+        },
+        {
+          "text": "You need a first move small enough to do now.",
+          "confidence": 0.989,
+          "box": [
+            [
+              113,
+              907
+            ],
+            [
+              926,
+              910
+            ],
+            [
+              926,
+              943
+            ],
+            [
+              113,
+              940
+            ]
+          ]
+        },
+        {
+          "text": "00:05/00:45",
+          "confidence": 0.986,
+          "box": [
+            [
+              1679,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1679,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.992,
+          "box": [
+            [
+              114,
+              1003
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              114,
+              1025
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.97,
+          "box": [
+            [
+              1584,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1584,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 5.5,
+      "frame": 132,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000132.jpg",
+      "brightness": 23.85,
+      "contrast_std": 43.6,
+      "motion_mean_abs": 0.13,
+      "motion_changed_pixels": 0.001,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.948
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#BA926B",
+          "rgb": [
+            186,
+            146,
+            107
+          ],
+          "hsl": [
+            29.6,
+            36.4,
+            57.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 6.0,
+      "frame": 144,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000144.jpg",
+      "brightness": 23.94,
+      "contrast_std": 43.8,
+      "motion_mean_abs": 0.09,
+      "motion_changed_pixels": 0.001,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.947
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#BF936A",
+          "rgb": [
+            191,
+            147,
+            106
+          ],
+          "hsl": [
+            28.9,
+            39.9,
+            58.2
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 6.5,
+      "frame": 156,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000156.jpg",
+      "brightness": 24.0,
+      "contrast_std": 43.92,
+      "motion_mean_abs": 0.06,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.947
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#C0946A",
+          "rgb": [
+            192,
+            148,
+            106
+          ],
+          "hsl": [
+            29.3,
+            40.6,
+            58.4
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 7.0,
+      "frame": 168,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000168.jpg",
+      "brightness": 24.02,
+      "contrast_std": 43.98,
+      "motion_mean_abs": 0.04,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.947
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#C19469",
+          "rgb": [
+            193,
+            148,
+            105
+          ],
+          "hsl": [
+            29.3,
+            41.5,
+            58.4
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 7.5,
+      "frame": 180,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000180.jpg",
+      "brightness": 24.04,
+      "contrast_std": 44.0,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.946
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#C29369",
+          "rgb": [
+            194,
+            147,
+            105
+          ],
+          "hsl": [
+            28.3,
+            42.2,
+            58.6
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 8.0,
+      "frame": 192,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000192.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.01,
+      "motion_mean_abs": 13.01,
+      "motion_changed_pixels": 0.051,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.997
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.002
+        },
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "time": 8.5,
+      "frame": 204,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000204.jpg",
+      "brightness": 30.08,
+      "contrast_std": 54.68,
+      "motion_mean_abs": 18.97,
+      "motion_changed_pixels": 0.079,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.925
+        },
+        {
+          "hex": "#EBEBE8",
+          "rgb": [
+            235,
+            235,
+            232
+          ],
+          "hsl": [
+            60.0,
+            7.0,
+            91.6
+          ],
+          "share": 0.062
+        },
+        {
+          "hex": "#957680",
+          "rgb": [
+            149,
+            118,
+            128
+          ],
+          "hsl": [
+            340.6,
+            12.8,
+            52.4
+          ],
+          "share": 0.013
+        }
+      ]
+    },
+    {
+      "time": 9.0,
+      "frame": 216,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000216.jpg",
+      "brightness": 30.07,
+      "contrast_std": 54.66,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.064
+        },
+        {
+          "hex": "#6A5765",
+          "rgb": [
+            106,
+            87,
+            101
+          ],
+          "hsl": [
+            315.8,
+            9.8,
+            37.8
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 9.5,
+      "frame": 228,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000228.jpg",
+      "brightness": 30.06,
+      "contrast_std": 54.62,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.064
+        },
+        {
+          "hex": "#6A5765",
+          "rgb": [
+            106,
+            87,
+            101
+          ],
+          "hsl": [
+            315.8,
+            9.8,
+            37.8
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 10.0,
+      "frame": 240,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000240.jpg",
+      "brightness": 30.05,
+      "contrast_std": 54.59,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.064
+        },
+        {
+          "hex": "#6B5765",
+          "rgb": [
+            107,
+            87,
+            101
+          ],
+          "hsl": [
+            318.0,
+            10.3,
+            38.0
+          ],
+          "share": 0.019
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELDNOTES/001",
+          "confidence": 0.959,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC·ORIGINALPILOT",
+          "confidence": 0.975,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1833,
+              67
+            ],
+            [
+              1833,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "CLEARONE",
+          "confidence": 0.983,
+          "box": [
+            [
+              114,
+              311
+            ],
+            [
+              529,
+              311
+            ],
+            [
+              529,
+              419
+            ],
+            [
+              114,
+              419
+            ]
+          ]
+        },
+        {
+          "text": "SMALLTHING.",
+          "confidence": 0.953,
+          "box": [
+            [
+              110,
+              439
+            ],
+            [
+              638,
+              439
+            ],
+            [
+              638,
+              542
+            ],
+            [
+              110,
+              542
+            ]
+          ]
+        },
+        {
+          "text": "Put your phone down. Open the page. Write one line.",
+          "confidence": 0.994,
+          "box": [
+            [
+              113,
+              907
+            ],
+            [
+              1031,
+              907
+            ],
+            [
+              1031,
+              946
+            ],
+            [
+              113,
+              946
+            ]
+          ]
+        },
+        {
+          "text": "00:10/00:45",
+          "confidence": 0.987,
+          "box": [
+            [
+              1679,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1679,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.991,
+          "box": [
+            [
+              114,
+              1003
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              114,
+              1025
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.986,
+          "box": [
+            [
+              1584,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1584,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 10.5,
+      "frame": 252,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000252.jpg",
+      "brightness": 30.03,
+      "contrast_std": 54.54,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.064
+        },
+        {
+          "hex": "#6C5866",
+          "rgb": [
+            108,
+            88,
+            102
+          ],
+          "hsl": [
+            318.0,
+            10.2,
+            38.4
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 11.0,
+      "frame": 264,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000264.jpg",
+      "brightness": 30.01,
+      "contrast_std": 54.5,
+      "motion_mean_abs": 0.04,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.063
+        },
+        {
+          "hex": "#6D5866",
+          "rgb": [
+            109,
+            88,
+            102
+          ],
+          "hsl": [
+            320.0,
+            10.7,
+            38.6
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 11.5,
+      "frame": 276,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000276.jpg",
+      "brightness": 30.0,
+      "contrast_std": 54.47,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.063
+        },
+        {
+          "hex": "#6E5866",
+          "rgb": [
+            110,
+            88,
+            102
+          ],
+          "hsl": [
+            321.8,
+            11.1,
+            38.8
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 12.0,
+      "frame": 288,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000288.jpg",
+      "brightness": 29.99,
+      "contrast_std": 54.44,
+      "motion_mean_abs": 0.03,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E9EAE7",
+          "rgb": [
+            233,
+            234,
+            231
+          ],
+          "hsl": [
+            80.0,
+            6.7,
+            91.2
+          ],
+          "share": 0.061
+        },
+        {
+          "hex": "#735F6D",
+          "rgb": [
+            115,
+            95,
+            109
+          ],
+          "hsl": [
+            318.0,
+            9.5,
+            41.2
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 12.5,
+      "frame": 300,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000300.jpg",
+      "brightness": 29.99,
+      "contrast_std": 54.42,
+      "motion_mean_abs": 0.02,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.063
+        },
+        {
+          "hex": "#705867",
+          "rgb": [
+            112,
+            88,
+            103
+          ],
+          "hsl": [
+            322.5,
+            12.0,
+            39.2
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 13.0,
+      "frame": 312,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000312.jpg",
+      "brightness": 29.97,
+      "contrast_std": 54.35,
+      "motion_mean_abs": 0.06,
+      "motion_changed_pixels": 0.001,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E9EAE7",
+          "rgb": [
+            233,
+            234,
+            231
+          ],
+          "hsl": [
+            80.0,
+            6.7,
+            91.2
+          ],
+          "share": 0.061
+        },
+        {
+          "hex": "#785E6B",
+          "rgb": [
+            120,
+            94,
+            107
+          ],
+          "hsl": [
+            330.0,
+            12.1,
+            42.0
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 13.5,
+      "frame": 324,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000324.jpg",
+      "brightness": 29.97,
+      "contrast_std": 54.34,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.917
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.062
+        },
+        {
+          "hex": "#745766",
+          "rgb": [
+            116,
+            87,
+            102
+          ],
+          "hsl": [
+            329.0,
+            14.3,
+            39.8
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 14.0,
+      "frame": 336,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000336.jpg",
+      "brightness": 29.97,
+      "contrast_std": 54.34,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.916
+        },
+        {
+          "hex": "#E7E8E5",
+          "rgb": [
+            231,
+            232,
+            229
+          ],
+          "hsl": [
+            80.0,
+            6.1,
+            90.4
+          ],
+          "share": 0.062
+        },
+        {
+          "hex": "#765766",
+          "rgb": [
+            118,
+            87,
+            102
+          ],
+          "hsl": [
+            331.0,
+            15.1,
+            40.2
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 14.5,
+      "frame": 348,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000348.jpg",
+      "brightness": 29.98,
+      "contrast_std": 54.34,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.923
+        },
+        {
+          "hex": "#EAEBE8",
+          "rgb": [
+            234,
+            235,
+            232
+          ],
+          "hsl": [
+            80.0,
+            7.0,
+            91.6
+          ],
+          "share": 0.06
+        },
+        {
+          "hex": "#9A6C77",
+          "rgb": [
+            154,
+            108,
+            119
+          ],
+          "hsl": [
+            345.7,
+            18.5,
+            51.4
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 15.0,
+      "frame": 360,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000360.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.03,
+      "motion_mean_abs": 18.8,
+      "motion_changed_pixels": 0.08,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.995
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.005
+        },
+        {
+          "hex": "#070C16",
+          "rgb": [
+            7,
+            12,
+            22
+          ],
+          "hsl": [
+            220.0,
+            51.7,
+            5.7
+          ],
+          "share": 0.0
+        }
+      ],
+      "ocr": []
+    },
+    {
+      "time": 15.5,
+      "frame": 372,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000372.jpg",
+      "brightness": 22.92,
+      "contrast_std": 38.22,
+      "motion_mean_abs": 11.8,
+      "motion_changed_pixels": 0.088,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#D84E5B",
+          "rgb": [
+            216,
+            78,
+            91
+          ],
+          "hsl": [
+            354.3,
+            63.9,
+            57.6
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 16.0,
+      "frame": 384,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000384.jpg",
+      "brightness": 22.98,
+      "contrast_std": 38.34,
+      "motion_mean_abs": 0.87,
+      "motion_changed_pixels": 0.01,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.95
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#D34D5A",
+          "rgb": [
+            211,
+            77,
+            90
+          ],
+          "hsl": [
+            354.2,
+            60.4,
+            56.5
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 16.5,
+      "frame": 396,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000396.jpg",
+      "brightness": 23.01,
+      "contrast_std": 38.43,
+      "motion_mean_abs": 0.75,
+      "motion_changed_pixels": 0.009,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#E7E9E8",
+          "rgb": [
+            231,
+            233,
+            232
+          ],
+          "hsl": [
+            150.0,
+            4.3,
+            91.0
+          ],
+          "share": 0.031
+        },
+        {
+          "hex": "#E54552",
+          "rgb": [
+            229,
+            69,
+            82
+          ],
+          "hsl": [
+            355.1,
+            75.5,
+            58.4
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 17.0,
+      "frame": 408,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000408.jpg",
+      "brightness": 23.03,
+      "contrast_std": 38.49,
+      "motion_mean_abs": 0.67,
+      "motion_changed_pixels": 0.008,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#E9EAE9",
+          "rgb": [
+            233,
+            234,
+            233
+          ],
+          "hsl": [
+            120.0,
+            2.3,
+            91.6
+          ],
+          "share": 0.03
+        },
+        {
+          "hex": "#E74855",
+          "rgb": [
+            231,
+            72,
+            85
+          ],
+          "hsl": [
+            355.1,
+            76.8,
+            59.4
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 17.5,
+      "frame": 420,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000420.jpg",
+      "brightness": 23.05,
+      "contrast_std": 38.54,
+      "motion_mean_abs": 0.58,
+      "motion_changed_pixels": 0.007,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.95
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#D84D5A",
+          "rgb": [
+            216,
+            77,
+            90
+          ],
+          "hsl": [
+            354.4,
+            64.1,
+            57.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 18.0,
+      "frame": 432,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000432.jpg",
+      "brightness": 23.06,
+      "contrast_std": 38.58,
+      "motion_mean_abs": 0.54,
+      "motion_changed_pixels": 0.006,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#E7E8E7",
+          "rgb": [
+            231,
+            232,
+            231
+          ],
+          "hsl": [
+            120.0,
+            2.1,
+            90.8
+          ],
+          "share": 0.031
+        },
+        {
+          "hex": "#ED4551",
+          "rgb": [
+            237,
+            69,
+            81
+          ],
+          "hsl": [
+            355.7,
+            82.4,
+            60.0
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 18.5,
+      "frame": 444,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000444.jpg",
+      "brightness": 23.84,
+      "contrast_std": 41.29,
+      "motion_mean_abs": 1.29,
+      "motion_changed_pixels": 0.012,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E0905F",
+          "rgb": [
+            224,
+            144,
+            95
+          ],
+          "hsl": [
+            22.8,
+            67.5,
+            62.5
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 19.0,
+      "frame": 456,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000456.jpg",
+      "brightness": 23.85,
+      "contrast_std": 41.3,
+      "motion_mean_abs": 0.73,
+      "motion_changed_pixels": 0.005,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#DF8D5D",
+          "rgb": [
+            223,
+            141,
+            93
+          ],
+          "hsl": [
+            22.2,
+            67.0,
+            62.0
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 19.5,
+      "frame": 468,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000468.jpg",
+      "brightness": 23.86,
+      "contrast_std": 41.32,
+      "motion_mean_abs": 0.55,
+      "motion_changed_pixels": 0.004,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E08C5F",
+          "rgb": [
+            224,
+            140,
+            95
+          ],
+          "hsl": [
+            20.9,
+            67.5,
+            62.5
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 20.0,
+      "frame": 480,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000480.jpg",
+      "brightness": 23.87,
+      "contrast_std": 41.34,
+      "motion_mean_abs": 0.48,
+      "motion_changed_pixels": 0.004,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E28F5E",
+          "rgb": [
+            226,
+            143,
+            94
+          ],
+          "hsl": [
+            22.3,
+            69.5,
+            62.7
+          ],
+          "share": 0.02
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELD NOTES/001",
+          "confidence": 0.935,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC·ORIGINALPILOT",
+          "confidence": 0.975,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1833,
+              67
+            ],
+            [
+              1833,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "THESWITCH",
+          "confidence": 0.988,
+          "box": [
+            [
+              112,
+              310
+            ],
+            [
+              572,
+              310
+            ],
+            [
+              572,
+              418
+            ],
+            [
+              112,
+              418
+            ]
+          ]
+        },
+        {
+          "text": "IS A START.",
+          "confidence": 0.891,
+          "box": [
+            [
+              111,
+              437
+            ],
+            [
+              540,
+              437
+            ],
+            [
+              540,
+              542
+            ],
+            [
+              111,
+              542
+            ]
+          ]
+        },
+        {
+          "text": "OFF",
+          "confidence": 0.996,
+          "box": [
+            [
+              1206,
+              520
+            ],
+            [
+              1266,
+              520
+            ],
+            [
+              1266,
+              550
+            ],
+            [
+              1206,
+              550
+            ]
+          ]
+        },
+        {
+          "text": "ON",
+          "confidence": 0.992,
+          "box": [
+            [
+              1541,
+              521
+            ],
+            [
+              1592,
+              521
+            ],
+            [
+              1592,
+              551
+            ],
+            [
+              1541,
+              551
+            ]
+          ]
+        },
+        {
+          "text": "Two minutes is not the whole task. It's the switch.",
+          "confidence": 0.973,
+          "box": [
+            [
+              112,
+              907
+            ],
+            [
+              969,
+              909
+            ],
+            [
+              969,
+              942
+            ],
+            [
+              112,
+              940
+            ]
+          ]
+        },
+        {
+          "text": "00:20/00:45",
+          "confidence": 0.986,
+          "box": [
+            [
+              1679,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1679,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.992,
+          "box": [
+            [
+              114,
+              1003
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              114,
+              1025
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.955,
+          "box": [
+            [
+              1585,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1585,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 20.5,
+      "frame": 492,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000492.jpg",
+      "brightness": 23.87,
+      "contrast_std": 41.35,
+      "motion_mean_abs": 0.28,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E38F5F",
+          "rgb": [
+            227,
+            143,
+            95
+          ],
+          "hsl": [
+            21.8,
+            70.2,
+            63.1
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 21.0,
+      "frame": 504,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000504.jpg",
+      "brightness": 23.88,
+      "contrast_std": 41.35,
+      "motion_mean_abs": 0.23,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E48F5D",
+          "rgb": [
+            228,
+            143,
+            93
+          ],
+          "hsl": [
+            22.2,
+            71.4,
+            62.9
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 21.5,
+      "frame": 516,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000516.jpg",
+      "brightness": 23.88,
+      "contrast_std": 41.36,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#0A111B",
+          "rgb": [
+            10,
+            17,
+            27
+          ],
+          "hsl": [
+            215.3,
+            45.9,
+            7.3
+          ],
+          "share": 0.951
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.029
+        },
+        {
+          "hex": "#E48E5F",
+          "rgb": [
+            228,
+            142,
+            95
+          ],
+          "hsl": [
+            21.2,
+            71.1,
+            63.3
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 22.0,
+      "frame": 528,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000528.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.03,
+      "motion_mean_abs": 12.69,
+      "motion_changed_pixels": 0.088,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.992
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.007
+        },
+        {
+          "hex": "#070C16",
+          "rgb": [
+            7,
+            12,
+            22
+          ],
+          "hsl": [
+            220.0,
+            51.7,
+            5.7
+          ],
+          "share": 0.001
+        }
+      ]
+    },
+    {
+      "time": 22.5,
+      "frame": 540,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000540.jpg",
+      "brightness": 21.8,
+      "contrast_std": 36.11,
+      "motion_mean_abs": 10.8,
+      "motion_changed_pixels": 0.087,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.962
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B06064",
+          "rgb": [
+            176,
+            96,
+            100
+          ],
+          "hsl": [
+            357.0,
+            33.6,
+            53.3
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 23.0,
+      "frame": 552,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000552.jpg",
+      "brightness": 21.8,
+      "contrast_std": 36.11,
+      "motion_mean_abs": 0.23,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.962
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B06064",
+          "rgb": [
+            176,
+            96,
+            100
+          ],
+          "hsl": [
+            357.0,
+            33.6,
+            53.3
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 23.5,
+      "frame": 564,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000564.jpg",
+      "brightness": 21.84,
+      "contrast_std": 36.24,
+      "motion_mean_abs": 0.21,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B16064",
+          "rgb": [
+            177,
+            96,
+            100
+          ],
+          "hsl": [
+            357.0,
+            34.2,
+            53.5
+          ],
+          "share": 0.017
+        }
+      ]
+    },
+    {
+      "time": 24.0,
+      "frame": 576,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000576.jpg",
+      "brightness": 21.85,
+      "contrast_std": 36.25,
+      "motion_mean_abs": 0.46,
+      "motion_changed_pixels": 0.005,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#AE5E64",
+          "rgb": [
+            174,
+            94,
+            100
+          ],
+          "hsl": [
+            355.5,
+            33.1,
+            52.5
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 24.5,
+      "frame": 588,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000588.jpg",
+      "brightness": 21.85,
+      "contrast_std": 36.25,
+      "motion_mean_abs": 0.43,
+      "motion_changed_pixels": 0.005,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#EDEEEC",
+          "rgb": [
+            237,
+            238,
+            236
+          ],
+          "hsl": [
+            90.0,
+            5.6,
+            92.9
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B05D63",
+          "rgb": [
+            176,
+            93,
+            99
+          ],
+          "hsl": [
+            355.7,
+            34.4,
+            52.7
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 25.0,
+      "frame": 600,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000600.jpg",
+      "brightness": 21.89,
+      "contrast_std": 36.37,
+      "motion_mean_abs": 0.4,
+      "motion_changed_pixels": 0.004,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B25F64",
+          "rgb": [
+            178,
+            95,
+            100
+          ],
+          "hsl": [
+            356.4,
+            35.0,
+            53.5
+          ],
+          "share": 0.018
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELDNOTES/001",
+          "confidence": 0.96,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC·ORIGINALPILOT",
+          "confidence": 0.976,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1832,
+              67
+            ],
+            [
+              1832,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "ONESMALL",
+          "confidence": 0.978,
+          "box": [
+            [
+              113,
+              311
+            ],
+            [
+              550,
+              311
+            ],
+            [
+              550,
+              419
+            ],
+            [
+              113,
+              419
+            ]
+          ]
+        },
+        {
+          "text": "ACTION.",
+          "confidence": 0.994,
+          "box": [
+            [
+              115,
+              438
+            ],
+            [
+              409,
+              438
+            ],
+            [
+              409,
+              542
+            ],
+            [
+              115,
+              542
+            ]
+          ]
+        },
+        {
+          "text": "01",
+          "confidence": 0.999,
+          "box": [
+            [
+              1144,
+              457
+            ],
+            [
+              1176,
+              457
+            ],
+            [
+              1176,
+              489
+            ],
+            [
+              1144,
+              489
+            ]
+          ]
+        },
+        {
+          "text": "02",
+          "confidence": 0.999,
+          "box": [
+            [
+              1330,
+              470
+            ],
+            [
+              1378,
+              470
+            ],
+            [
+              1378,
+              512
+            ],
+            [
+              1330,
+              512
+            ]
+          ]
+        },
+        {
+          "text": "03",
+          "confidence": 0.998,
+          "box": [
+            [
+              1516,
+              509
+            ],
+            [
+              1570,
+              509
+            ],
+            [
+              1570,
+              561
+            ],
+            [
+              1516,
+              561
+            ]
+          ]
+        },
+        {
+          "text": "OPEN",
+          "confidence": 0.988,
+          "box": [
+            [
+              1138,
+              579
+            ],
+            [
+              1221,
+              579
+            ],
+            [
+              1221,
+              609
+            ],
+            [
+              1138,
+              609
+            ]
+          ]
+        },
+        {
+          "text": "WRITE",
+          "confidence": 0.991,
+          "box": [
+            [
+              1328,
+              597
+            ],
+            [
+              1420,
+              597
+            ],
+            [
+              1420,
+              624
+            ],
+            [
+              1328,
+              624
+            ]
+          ]
+        },
+        {
+          "text": "REPEAT",
+          "confidence": 0.988,
+          "box": [
+            [
+              1518,
+              638
+            ],
+            [
+              1630,
+              638
+            ],
+            [
+              1630,
+              668
+            ],
+            [
+              1518,
+              668
+            ]
+          ]
+        },
+        {
+          "text": "When the timer ends, decide: stop, or keep going.",
+          "confidence": 0.998,
+          "box": [
+            [
+              112,
+              903
+            ],
+            [
+              977,
+              908
+            ],
+            [
+              977,
+              948
+            ],
+            [
+              112,
+              943
+            ]
+          ]
+        },
+        {
+          "text": "00:25/00:45",
+          "confidence": 0.984,
+          "box": [
+            [
+              1680,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1680,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.991,
+          "box": [
+            [
+              114,
+              1003
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              114,
+              1025
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.982,
+          "box": [
+            [
+              1585,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1585,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 25.5,
+      "frame": 612,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000612.jpg",
+      "brightness": 21.9,
+      "contrast_std": 36.38,
+      "motion_mean_abs": 0.28,
+      "motion_changed_pixels": 0.003,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.96
+        },
+        {
+          "hex": "#ECEDEB",
+          "rgb": [
+            236,
+            237,
+            235
+          ],
+          "hsl": [
+            90.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B46065",
+          "rgb": [
+            180,
+            96,
+            101
+          ],
+          "hsl": [
+            356.4,
+            35.9,
+            54.1
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 26.0,
+      "frame": 624,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000624.jpg",
+      "brightness": 21.9,
+      "contrast_std": 36.39,
+      "motion_mean_abs": 0.58,
+      "motion_changed_pixels": 0.007,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.96
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B66266",
+          "rgb": [
+            182,
+            98,
+            102
+          ],
+          "hsl": [
+            357.1,
+            36.5,
+            54.9
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 26.5,
+      "frame": 636,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000636.jpg",
+      "brightness": 21.91,
+      "contrast_std": 36.39,
+      "motion_mean_abs": 0.49,
+      "motion_changed_pixels": 0.004,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.961
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B45F64",
+          "rgb": [
+            180,
+            95,
+            100
+          ],
+          "hsl": [
+            356.5,
+            36.2,
+            53.9
+          ],
+          "share": 0.018
+        }
+      ]
+    },
+    {
+      "time": 27.0,
+      "frame": 648,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000648.jpg",
+      "brightness": 21.95,
+      "contrast_std": 36.51,
+      "motion_mean_abs": 0.28,
+      "motion_changed_pixels": 0.003,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.96
+        },
+        {
+          "hex": "#EBECEB",
+          "rgb": [
+            235,
+            236,
+            235
+          ],
+          "hsl": [
+            120.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B55F64",
+          "rgb": [
+            181,
+            95,
+            100
+          ],
+          "hsl": [
+            356.5,
+            36.8,
+            54.1
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 27.5,
+      "frame": 660,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000660.jpg",
+      "brightness": 21.95,
+      "contrast_std": 36.52,
+      "motion_mean_abs": 0.28,
+      "motion_changed_pixels": 0.003,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.96
+        },
+        {
+          "hex": "#EDEDEB",
+          "rgb": [
+            237,
+            237,
+            235
+          ],
+          "hsl": [
+            60.0,
+            5.3,
+            92.5
+          ],
+          "share": 0.021
+        },
+        {
+          "hex": "#B45E64",
+          "rgb": [
+            180,
+            94,
+            100
+          ],
+          "hsl": [
+            355.8,
+            36.4,
+            53.7
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 28.0,
+      "frame": 672,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000672.jpg",
+      "brightness": 21.96,
+      "contrast_std": 36.53,
+      "motion_mean_abs": 0.2,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.959
+        },
+        {
+          "hex": "#E9ECEB",
+          "rgb": [
+            233,
+            236,
+            235
+          ],
+          "hsl": [
+            160.0,
+            7.3,
+            92.0
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#B65F64",
+          "rgb": [
+            182,
+            95,
+            100
+          ],
+          "hsl": [
+            356.6,
+            37.3,
+            54.3
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 28.5,
+      "frame": 684,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000684.jpg",
+      "brightness": 21.96,
+      "contrast_std": 36.53,
+      "motion_mean_abs": 0.09,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.959
+        },
+        {
+          "hex": "#E9ECEB",
+          "rgb": [
+            233,
+            236,
+            235
+          ],
+          "hsl": [
+            160.0,
+            7.3,
+            92.0
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#B85E63",
+          "rgb": [
+            184,
+            94,
+            99
+          ],
+          "hsl": [
+            356.7,
+            38.8,
+            54.5
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 29.0,
+      "frame": 696,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000696.jpg",
+      "brightness": 21.96,
+      "contrast_std": 36.53,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.959
+        },
+        {
+          "hex": "#E9ECEB",
+          "rgb": [
+            233,
+            236,
+            235
+          ],
+          "hsl": [
+            160.0,
+            7.3,
+            92.0
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#B85E63",
+          "rgb": [
+            184,
+            94,
+            99
+          ],
+          "hsl": [
+            356.7,
+            38.8,
+            54.5
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 29.5,
+      "frame": 708,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000708.jpg",
+      "brightness": 21.97,
+      "contrast_std": 36.54,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09111B",
+          "rgb": [
+            9,
+            17,
+            27
+          ],
+          "hsl": [
+            213.3,
+            50.0,
+            7.1
+          ],
+          "share": 0.959
+        },
+        {
+          "hex": "#E9ECEB",
+          "rgb": [
+            233,
+            236,
+            235
+          ],
+          "hsl": [
+            160.0,
+            7.3,
+            92.0
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#B95D63",
+          "rgb": [
+            185,
+            93,
+            99
+          ],
+          "hsl": [
+            356.1,
+            39.7,
+            54.5
+          ],
+          "share": 0.019
+        }
+      ]
+    },
+    {
+      "time": 30.0,
+      "frame": 720,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000720.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.03,
+      "motion_mean_abs": 10.94,
+      "motion_changed_pixels": 0.088,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.99
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.01
+        },
+        {
+          "hex": "#070C16",
+          "rgb": [
+            7,
+            12,
+            22
+          ],
+          "hsl": [
+            220.0,
+            51.7,
+            5.7
+          ],
+          "share": 0.001
+        }
+      ],
+      "ocr": []
+    },
+    {
+      "time": 30.5,
+      "frame": 732,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000732.jpg",
+      "brightness": 21.07,
+      "contrast_std": 33.59,
+      "motion_mean_abs": 10.09,
+      "motion_changed_pixels": 0.076,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#C5525D",
+          "rgb": [
+            197,
+            82,
+            93
+          ],
+          "hsl": [
+            354.3,
+            49.8,
+            54.7
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 31.0,
+      "frame": 744,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000744.jpg",
+      "brightness": 21.07,
+      "contrast_std": 33.59,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#C6525D",
+          "rgb": [
+            198,
+            82,
+            93
+          ],
+          "hsl": [
+            354.3,
+            50.4,
+            54.9
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 31.5,
+      "frame": 756,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000756.jpg",
+      "brightness": 21.07,
+      "contrast_std": 33.6,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#C6525D",
+          "rgb": [
+            198,
+            82,
+            93
+          ],
+          "hsl": [
+            354.3,
+            50.4,
+            54.9
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 32.0,
+      "frame": 768,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000768.jpg",
+      "brightness": 21.08,
+      "contrast_std": 33.6,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.957
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        },
+        {
+          "hex": "#C6525D",
+          "rgb": [
+            198,
+            82,
+            93
+          ],
+          "hsl": [
+            354.3,
+            50.4,
+            54.9
+          ],
+          "share": 0.021
+        }
+      ]
+    },
+    {
+      "time": 32.5,
+      "frame": 780,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000780.jpg",
+      "brightness": 21.37,
+      "contrast_std": 34.43,
+      "motion_mean_abs": 0.29,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.955
+        },
+        {
+          "hex": "#CD5C5C",
+          "rgb": [
+            205,
+            92,
+            92
+          ],
+          "hsl": [
+            0.0,
+            53.1,
+            58.2
+          ],
+          "share": 0.023
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        }
+      ]
+    },
+    {
+      "time": 33.0,
+      "frame": 792,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000792.jpg",
+      "brightness": 21.38,
+      "contrast_std": 34.43,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.955
+        },
+        {
+          "hex": "#CD5B5C",
+          "rgb": [
+            205,
+            91,
+            92
+          ],
+          "hsl": [
+            359.5,
+            53.3,
+            58.0
+          ],
+          "share": 0.024
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        }
+      ]
+    },
+    {
+      "time": 33.5,
+      "frame": 804,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000804.jpg",
+      "brightness": 21.38,
+      "contrast_std": 34.44,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.955
+        },
+        {
+          "hex": "#CD5B5C",
+          "rgb": [
+            205,
+            91,
+            92
+          ],
+          "hsl": [
+            359.5,
+            53.3,
+            58.0
+          ],
+          "share": 0.024
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        }
+      ]
+    },
+    {
+      "time": 34.0,
+      "frame": 816,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000816.jpg",
+      "brightness": 21.38,
+      "contrast_std": 34.45,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.954
+        },
+        {
+          "hex": "#CD5B5C",
+          "rgb": [
+            205,
+            91,
+            92
+          ],
+          "hsl": [
+            359.5,
+            53.3,
+            58.0
+          ],
+          "share": 0.024
+        },
+        {
+          "hex": "#EBECEC",
+          "rgb": [
+            235,
+            236,
+            236
+          ],
+          "hsl": [
+            180.0,
+            2.6,
+            92.4
+          ],
+          "share": 0.022
+        }
+      ]
+    },
+    {
+      "time": 34.5,
+      "frame": 828,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000828.jpg",
+      "brightness": 21.63,
+      "contrast_std": 35.03,
+      "motion_mean_abs": 0.26,
+      "motion_changed_pixels": 0.002,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.954
+        },
+        {
+          "hex": "#E4EAEB",
+          "rgb": [
+            228,
+            234,
+            235
+          ],
+          "hsl": [
+            188.6,
+            14.9,
+            90.8
+          ],
+          "share": 0.023
+        },
+        {
+          "hex": "#D55A5A",
+          "rgb": [
+            213,
+            90,
+            90
+          ],
+          "hsl": [
+            0.0,
+            59.4,
+            59.4
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 35.0,
+      "frame": 840,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000840.jpg",
+      "brightness": 21.64,
+      "contrast_std": 35.03,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.953
+        },
+        {
+          "hex": "#CE5B5C",
+          "rgb": [
+            206,
+            91,
+            92
+          ],
+          "hsl": [
+            359.5,
+            54.0,
+            58.2
+          ],
+          "share": 0.024
+        },
+        {
+          "hex": "#E5EBEB",
+          "rgb": [
+            229,
+            235,
+            235
+          ],
+          "hsl": [
+            180.0,
+            13.0,
+            91.0
+          ],
+          "share": 0.023
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELD NOTES/001",
+          "confidence": 0.935,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC·ORIGINALPILOT",
+          "confidence": 0.975,
+          "box": [
+            [
+              1499,
+              67
+            ],
+            [
+              1832,
+              67
+            ],
+            [
+              1832,
+              89
+            ],
+            [
+              1499,
+              89
+            ]
+          ]
+        },
+        {
+          "text": "THEN",
+          "confidence": 0.992,
+          "box": [
+            [
+              112,
+              311
+            ],
+            [
+              310,
+              311
+            ],
+            [
+              310,
+              418
+            ],
+            [
+              112,
+              418
+            ]
+          ]
+        },
+        {
+          "text": "ANOTHER.",
+          "confidence": 0.976,
+          "box": [
+            [
+              115,
+              438
+            ],
+            [
+              474,
+              438
+            ],
+            [
+              474,
+              543
+            ],
+            [
+              115,
+              543
+            ]
+          ]
+        },
+        {
+          "text": "37",
+          "confidence": 0.996,
+          "box": [
+            [
+              1529,
+              519
+            ],
+            [
+              1615,
+              519
+            ],
+            [
+              1615,
+              572
+            ],
+            [
+              1529,
+              572
+            ]
+          ]
+        },
+        {
+          "text": "2",
+          "confidence": 0.999,
+          "box": [
+            [
+              1365,
+              608
+            ],
+            [
+              1390,
+              608
+            ],
+            [
+              1390,
+              637
+            ],
+            [
+              1365,
+              637
+            ]
+          ]
+        },
+        {
+          "text": "One small action gives the next one somewhere to begin.",
+          "confidence": 0.978,
+          "box": [
+            [
+              113,
+              905
+            ],
+            [
+              1103,
+              908
+            ],
+            [
+              1103,
+              947
+            ],
+            [
+              113,
+              944
+            ]
+          ]
+        },
+        {
+          "text": "00:35/00:45",
+          "confidence": 0.98,
+          "box": [
+            [
+              1680,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1680,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.992,
+          "box": [
+            [
+              114,
+              1003
+            ],
+            [
+              414,
+              1003
+            ],
+            [
+              414,
+              1025
+            ],
+            [
+              114,
+              1025
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.956,
+          "box": [
+            [
+              1585,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1585,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 35.5,
+      "frame": 852,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000852.jpg",
+      "brightness": 21.64,
+      "contrast_std": 35.04,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.954
+        },
+        {
+          "hex": "#D55A5A",
+          "rgb": [
+            213,
+            90,
+            90
+          ],
+          "hsl": [
+            0.0,
+            59.4,
+            59.4
+          ],
+          "share": 0.023
+        },
+        {
+          "hex": "#E4EAEB",
+          "rgb": [
+            228,
+            234,
+            235
+          ],
+          "hsl": [
+            188.6,
+            14.9,
+            90.8
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 36.0,
+      "frame": 864,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000864.jpg",
+      "brightness": 21.65,
+      "contrast_std": 35.04,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.954
+        },
+        {
+          "hex": "#D55A5A",
+          "rgb": [
+            213,
+            90,
+            90
+          ],
+          "hsl": [
+            0.0,
+            59.4,
+            59.4
+          ],
+          "share": 0.023
+        },
+        {
+          "hex": "#E4EAEB",
+          "rgb": [
+            228,
+            234,
+            235
+          ],
+          "hsl": [
+            188.6,
+            14.9,
+            90.8
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 36.5,
+      "frame": 876,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000876.jpg",
+      "brightness": 21.65,
+      "contrast_std": 35.05,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.953
+        },
+        {
+          "hex": "#CE5A5B",
+          "rgb": [
+            206,
+            90,
+            91
+          ],
+          "hsl": [
+            359.5,
+            54.2,
+            58.0
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#E5EBEB",
+          "rgb": [
+            229,
+            235,
+            235
+          ],
+          "hsl": [
+            180.0,
+            13.0,
+            91.0
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 37.0,
+      "frame": 888,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000888.jpg",
+      "brightness": 21.65,
+      "contrast_std": 35.05,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.952
+        },
+        {
+          "hex": "#CF5A5B",
+          "rgb": [
+            207,
+            90,
+            91
+          ],
+          "hsl": [
+            359.5,
+            54.9,
+            58.2
+          ],
+          "share": 0.025
+        },
+        {
+          "hex": "#E5EBEB",
+          "rgb": [
+            229,
+            235,
+            235
+          ],
+          "hsl": [
+            180.0,
+            13.0,
+            91.0
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 37.5,
+      "frame": 900,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000900.jpg",
+      "brightness": 21.65,
+      "contrast_std": 35.06,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101B",
+          "rgb": [
+            9,
+            16,
+            27
+          ],
+          "hsl": [
+            216.7,
+            50.0,
+            7.1
+          ],
+          "share": 0.954
+        },
+        {
+          "hex": "#D6595A",
+          "rgb": [
+            214,
+            89,
+            90
+          ],
+          "hsl": [
+            359.5,
+            60.4,
+            59.4
+          ],
+          "share": 0.023
+        },
+        {
+          "hex": "#E4EAEB",
+          "rgb": [
+            228,
+            234,
+            235
+          ],
+          "hsl": [
+            188.6,
+            14.9,
+            90.8
+          ],
+          "share": 0.023
+        }
+      ]
+    },
+    {
+      "time": 38.0,
+      "frame": 912,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000912.jpg",
+      "brightness": 11.0,
+      "contrast_std": 0.03,
+      "motion_mean_abs": 10.68,
+      "motion_changed_pixels": 0.077,
+      "colors": [
+        {
+          "hex": "#070C14",
+          "rgb": [
+            7,
+            12,
+            20
+          ],
+          "hsl": [
+            216.9,
+            48.1,
+            5.3
+          ],
+          "share": 0.988
+        },
+        {
+          "hex": "#070C12",
+          "rgb": [
+            7,
+            12,
+            18
+          ],
+          "hsl": [
+            212.7,
+            44.0,
+            4.9
+          ],
+          "share": 0.012
+        },
+        {
+          "hex": "#070C13",
+          "rgb": [
+            7,
+            12,
+            19
+          ],
+          "hsl": [
+            215.0,
+            46.2,
+            5.1
+          ],
+          "share": 0.0
+        }
+      ]
+    },
+    {
+      "time": 38.5,
+      "frame": 924,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000924.jpg",
+      "brightness": 24.25,
+      "contrast_std": 40.57,
+      "motion_mean_abs": 13.08,
+      "motion_changed_pixels": 0.063,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56C56",
+          "rgb": [
+            229,
+            108,
+            86
+          ],
+          "hsl": [
+            9.2,
+            73.3,
+            61.8
+          ],
+          "share": 0.048
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 39.0,
+      "frame": 936,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000936.jpg",
+      "brightness": 24.25,
+      "contrast_std": 40.57,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56C56",
+          "rgb": [
+            229,
+            108,
+            86
+          ],
+          "hsl": [
+            9.2,
+            73.3,
+            61.8
+          ],
+          "share": 0.048
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 39.5,
+      "frame": 948,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000948.jpg",
+      "brightness": 24.26,
+      "contrast_std": 40.58,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56C56",
+          "rgb": [
+            229,
+            108,
+            86
+          ],
+          "hsl": [
+            9.2,
+            73.3,
+            61.8
+          ],
+          "share": 0.048
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 40.0,
+      "frame": 960,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000960.jpg",
+      "brightness": 24.26,
+      "contrast_std": 40.58,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56B55",
+          "rgb": [
+            229,
+            107,
+            85
+          ],
+          "hsl": [
+            9.2,
+            73.5,
+            61.6
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ],
+      "ocr": [
+        {
+          "text": "FIELD NOTES/001",
+          "confidence": 0.934,
+          "box": [
+            [
+              257,
+              66
+            ],
+            [
+              493,
+              66
+            ],
+            [
+              493,
+              91
+            ],
+            [
+              257,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "45SEC ·ORIGINAL PILOT",
+          "confidence": 0.94,
+          "box": [
+            [
+              1498,
+              66
+            ],
+            [
+              1833,
+              66
+            ],
+            [
+              1833,
+              91
+            ],
+            [
+              1498,
+              91
+            ]
+          ]
+        },
+        {
+          "text": "STARTWITH",
+          "confidence": 0.988,
+          "box": [
+            [
+              111,
+              312
+            ],
+            [
+              570,
+              312
+            ],
+            [
+              570,
+              419
+            ],
+            [
+              111,
+              419
+            ]
+          ]
+        },
+        {
+          "text": "TWO MINUTES",
+          "confidence": 0.97,
+          "box": [
+            [
+              112,
+              435
+            ],
+            [
+              662,
+              439
+            ],
+            [
+              661,
+              546
+            ],
+            [
+              111,
+              542
+            ]
+          ]
+        },
+        {
+          "text": "02:00",
+          "confidence": 0.971,
+          "box": [
+            [
+              1290,
+              469
+            ],
+            [
+              1514,
+              469
+            ],
+            [
+              1514,
+              568
+            ],
+            [
+              1290,
+              568
+            ]
+          ]
+        },
+        {
+          "text": "START SMALL",
+          "confidence": 0.928,
+          "box": [
+            [
+              1307,
+              605
+            ],
+            [
+              1495,
+              605
+            ],
+            [
+              1495,
+              630
+            ],
+            [
+              1307,
+              630
+            ]
+          ]
+        },
+        {
+          "text": "PICKONE THING. START NOW.",
+          "confidence": 0.938,
+          "box": [
+            [
+              117,
+              695
+            ],
+            [
+              694,
+              695
+            ],
+            [
+              694,
+              725
+            ],
+            [
+              117,
+              725
+            ]
+          ]
+        },
+        {
+          "text": "Pick one thing. Give it two minutes. Start now.",
+          "confidence": 0.995,
+          "box": [
+            [
+              113,
+              905
+            ],
+            [
+              912,
+              908
+            ],
+            [
+              912,
+              947
+            ],
+            [
+              113,
+              944
+            ]
+          ]
+        },
+        {
+          "text": "00:40/00:45",
+          "confidence": 0.987,
+          "box": [
+            [
+              1679,
+              935
+            ],
+            [
+              1833,
+              935
+            ],
+            [
+              1833,
+              959
+            ],
+            [
+              1679,
+              959
+            ]
+          ]
+        },
+        {
+          "text": "THETWO-MINUTESWITCH",
+          "confidence": 0.994,
+          "box": [
+            [
+              115,
+              1005
+            ],
+            [
+              413,
+              1005
+            ],
+            [
+              413,
+              1024
+            ],
+            [
+              115,
+              1024
+            ]
+          ]
+        },
+        {
+          "text": "STUDIOOS/PILOT01",
+          "confidence": 0.975,
+          "box": [
+            [
+              1584,
+              1003
+            ],
+            [
+              1832,
+              1003
+            ],
+            [
+              1832,
+              1025
+            ],
+            [
+              1584,
+              1025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "time": 40.5,
+      "frame": 972,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000972.jpg",
+      "brightness": 24.27,
+      "contrast_std": 40.59,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56B55",
+          "rgb": [
+            229,
+            107,
+            85
+          ],
+          "hsl": [
+            9.2,
+            73.5,
+            61.6
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 41.0,
+      "frame": 984,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000984.jpg",
+      "brightness": 24.27,
+      "contrast_std": 40.59,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E56B55",
+          "rgb": [
+            229,
+            107,
+            85
+          ],
+          "hsl": [
+            9.2,
+            73.5,
+            61.6
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 41.5,
+      "frame": 996,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0000996.jpg",
+      "brightness": 24.27,
+      "contrast_std": 40.59,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E66B55",
+          "rgb": [
+            230,
+            107,
+            85
+          ],
+          "hsl": [
+            9.1,
+            74.4,
+            61.8
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 42.0,
+      "frame": 1008,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001008.jpg",
+      "brightness": 24.28,
+      "contrast_std": 40.6,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.932
+        },
+        {
+          "hex": "#E66B55",
+          "rgb": [
+            230,
+            107,
+            85
+          ],
+          "hsl": [
+            9.1,
+            74.4,
+            61.8
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 42.5,
+      "frame": 1020,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001020.jpg",
+      "brightness": 24.28,
+      "contrast_std": 40.6,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.931
+        },
+        {
+          "hex": "#E66B55",
+          "rgb": [
+            230,
+            107,
+            85
+          ],
+          "hsl": [
+            9.1,
+            74.4,
+            61.8
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 43.0,
+      "frame": 1032,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001032.jpg",
+      "brightness": 24.28,
+      "contrast_std": 40.61,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.931
+        },
+        {
+          "hex": "#E4494F",
+          "rgb": [
+            228,
+            73,
+            79
+          ],
+          "hsl": [
+            357.7,
+            74.2,
+            59.0
+          ],
+          "share": 0.035
+        },
+        {
+          "hex": "#EDDBB4",
+          "rgb": [
+            237,
+            219,
+            180
+          ],
+          "hsl": [
+            41.1,
+            61.3,
+            81.8
+          ],
+          "share": 0.034
+        }
+      ]
+    },
+    {
+      "time": 43.5,
+      "frame": 1044,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001044.jpg",
+      "brightness": 24.29,
+      "contrast_std": 40.61,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.931
+        },
+        {
+          "hex": "#E66B55",
+          "rgb": [
+            230,
+            107,
+            85
+          ],
+          "hsl": [
+            9.1,
+            74.4,
+            61.8
+          ],
+          "share": 0.049
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 44.0,
+      "frame": 1056,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001056.jpg",
+      "brightness": 24.29,
+      "contrast_std": 40.61,
+      "motion_mean_abs": 0.01,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.931
+        },
+        {
+          "hex": "#E56A55",
+          "rgb": [
+            229,
+            106,
+            85
+          ],
+          "hsl": [
+            8.7,
+            73.5,
+            61.6
+          ],
+          "share": 0.05
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    },
+    {
+      "time": 44.5,
+      "frame": 1068,
+      "path": "03_Frames_ContactSheets/frames/relentx-pilot/0001068.jpg",
+      "brightness": 24.29,
+      "contrast_std": 40.62,
+      "motion_mean_abs": 0.0,
+      "motion_changed_pixels": 0.0,
+      "colors": [
+        {
+          "hex": "#09101A",
+          "rgb": [
+            9,
+            16,
+            26
+          ],
+          "hsl": [
+            215.3,
+            48.6,
+            6.9
+          ],
+          "share": 0.931
+        },
+        {
+          "hex": "#E66A55",
+          "rgb": [
+            230,
+            106,
+            85
+          ],
+          "hsl": [
+            8.7,
+            74.4,
+            61.8
+          ],
+          "share": 0.05
+        },
+        {
+          "hex": "#EFEFEE",
+          "rgb": [
+            239,
+            239,
+            238
+          ],
+          "hsl": [
+            60.0,
+            3.0,
+            93.5
+          ],
+          "share": 0.02
+        }
+      ]
+    }
+  ],
+  "contact_sheets": [
+    "03_Frames_ContactSheets/relentx-pilot/sheet-001.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-002.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-003.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-004.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-005.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-006.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-007.jpg",
+    "03_Frames_ContactSheets/relentx-pilot/sheet-008.jpg"
+  ],
+  "ocr": true,
+  "ocr_every": 5.0,
+  "live_action": "requires human/vision review; automatic metrics do not identify live action",
+  "rights": "reference_only unless explicitly authorized"
+}
