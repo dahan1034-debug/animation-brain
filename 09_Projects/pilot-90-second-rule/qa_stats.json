@@ -1,0 +1,47 @@
+{
+  "transcript": "04_Transcripts_Audio/pilot-90-second-rule_VO.txt",
+  "duration_s": 200.0,
+  "words": 566,
+  "unique_words": 232,
+  "type_token_ratio": 0.41,
+  "wpm": 169.8,
+  "sentences": 74,
+  "avg_sentence_words": 7.65,
+  "median_sentence_words": 7.0,
+  "shortest_sentence_words": 2,
+  "longest_sentence_words": 21,
+  "hook_window": {
+    "first_3s_words": 8,
+    "first_5s_words": 14
+  },
+  "you_density_pct": 7.95,
+  "imperative_hits": 15,
+  "fear_hits": 10,
+  "power_hits": 9,
+  "fear_power_ratio": 1.11,
+  "first_half_power_minus_fear": null,
+  "flesch_reading_ease": 89.1,
+  "beats": [
+    {
+      "marker": "step one",
+      "found": true,
+      "word_index": 128,
+      "pct_through": 22.6,
+      "est_time_s": 45.23
+    },
+    {
+      "marker": "step five",
+      "found": true,
+      "word_index": 417,
+      "pct_through": 73.7,
+      "est_time_s": 147.35
+    },
+    {
+      "marker": "subscribe",
+      "found": true,
+      "word_index": 560,
+      "pct_through": 98.9,
+      "est_time_s": 197.88
+    }
+  ]
+}

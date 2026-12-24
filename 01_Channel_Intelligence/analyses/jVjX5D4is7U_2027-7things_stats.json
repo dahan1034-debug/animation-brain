@@ -1,0 +1,60 @@
+{
+  "transcript": "04_Transcripts_Audio/jVjX5D4is7U_2027-7things.txt",
+  "duration_s": 196.0,
+  "words": 551,
+  "unique_words": 266,
+  "type_token_ratio": 0.483,
+  "wpm": 168.7,
+  "sentences": 60,
+  "avg_sentence_words": 9.18,
+  "median_sentence_words": 8.0,
+  "shortest_sentence_words": 1,
+  "longest_sentence_words": 25,
+  "hook_window": {
+    "first_3s_words": 8,
+    "first_5s_words": 14
+  },
+  "you_density_pct": 9.07,
+  "imperative_hits": 23,
+  "fear_hits": 0,
+  "power_hits": 4,
+  "fear_power_ratio": 0.0,
+  "first_half_power_minus_fear": null,
+  "flesch_reading_ease": 85.8,
+  "beats": [
+    {
+      "marker": "step one",
+      "found": false
+    },
+    {
+      "marker": "step two",
+      "found": false
+    },
+    {
+      "marker": "step three",
+      "found": false
+    },
+    {
+      "marker": "step four",
+      "found": false
+    },
+    {
+      "marker": "step five",
+      "found": false
+    },
+    {
+      "marker": "number seven",
+      "found": true,
+      "word_index": 452,
+      "pct_through": 82.0,
+      "est_time_s": 160.78
+    },
+    {
+      "marker": "subscribe",
+      "found": true,
+      "word_index": 550,
+      "pct_through": 99.8,
+      "est_time_s": 195.64
+    }
+  ]
+}
