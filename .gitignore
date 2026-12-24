@@ -1,0 +1,32 @@
+# --- media & heavy artifacts (analyze locally, never commit) ---
+02_Raw_Videos/*
+!02_Raw_Videos/.gitkeep
+03_Frames_ContactSheets/*/
+!03_Frames_ContactSheets/.gitkeep
+04_Transcripts_Audio/*.wav
+04_Transcripts_Audio/*.mp3
+04_Transcripts_Audio/*.m4a
+07_Assets/**/*.mp4
+07_Assets/**/*.mov
+07_Assets/**/*.wav
+07_Assets/**/*.psd
+07_Assets/**/*.blend
+14_Thumbnails/raw/*
+!14_Thumbnails/raw/.gitkeep
+
+# --- toolchain state ---
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.probe_cache/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- pipeline self-test artifacts ---
+15_Experiments_Pilot/**/*.mp4
+15_Experiments_Pilot/**/probe/frames/

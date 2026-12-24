@@ -89,3 +89,30 @@ projects/friction-explainer/
 ## الترخيص والاستخدام
 
 المحتوى المكتوب في هذا المستودع (AGENTS.md، المهارات المخصصة، `knowledge/`، `library/`) متاح للاستخدام والتعديل بحرية مع الإشارة إلى المصدر. المهارات المستوردة تبقى تحت تراخيصها الأصلية كما هو موضح أعلاه وفي `CREDITS.md`.
+
+---
+
+## Studio OS (RelentX / Praximorph) — الطبقة التشغيلية الجديدة
+
+أُضيفت فوق هذا المستودع طبقة إنتاج كاملة لقناة `@officialrelentx`، بهيكل مرقّم `00_Governance` … `15_Experiments_Pilot`:
+
+| ابدأ من | لماذا |
+|---|---|
+| [`KICKOFF_AR.md`](KICKOFF_AR.md) | الفهم، الخطة على 6 مراحل، العوائق الحقيقية، ما هو مطلوب منك |
+| [`00_Governance/CHARTER.md`](00_Governance/CHARTER.md) | الميثاق: ما هوغير قابل للتفاوض (القياس قبل الرأي، وسم الثقة، الحقوق) |
+| [`06_Style_Skill/RelentX_Praximorph_Master_Style_Skill.md`](06_Style_Skill/RelentX_Praximorph_Master_Style_Skill.md) | ملف المهارة (v0.1): نظام سردي/صوتي مقاس + نظام بصري بانتظار الإطارات |
+| [`01_Channel_Intelligence/`](01_Channel_Intelligence/) | جرد 68 فيديو + بروفايل القناة + أول تحليل مجهري |
+| [`TOOLS_REGISTRY.md`](TOOLS_REGISTRY.md) | حالة كل أداة الحقيقية (مثبتة / فاشلة / بديل) |
+| `bash 12_Tools/bootstrap.sh` | إعادة تثبيت حزمة الوسائط (ffmpeg من wheel، opencv، numpy، Pillow) |
+
+**كيف تُستخدم أدوات القياس:**
+
+```bash
+# فحص جنائي لأي فيديو: مشاهد، إطارات، لوحة ألوان HEX، حركة، contact sheet
+python3 12_Tools/scripts/relentx_probe.py path/to/video.mp4 --out out/dir --sample 0.5
+
+# فحص طبقة النص/VO: سرعة الإلقاء، طول الجمل، كثافة المخاطبة، خريطة الإيقاع
+python3 12_Tools/scripts/transcript_stats.py transcript.txt --duration 162
+```
+
+> **قاعدة هذا المستودع:** كل رقم يُنشر يجب أن يكون له أداة نُفِّذت أو صفحة قُرئت. كل قاعدة في ملف المهارة تحمل وسم `[مقاس]` أو `[مستنتج]` أو `[فرضية]`.
