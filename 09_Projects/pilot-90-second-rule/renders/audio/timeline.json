@@ -1,0 +1,68 @@
+{
+  "total": 214.83,
+  "sections": [
+    {
+      "key": "hook",
+      "start": 0.0,
+      "dur": 11.598,
+      "end": 11.598,
+      "file": "s1_hook.mp3"
+    },
+    {
+      "key": "diagnose",
+      "start": 12.198,
+      "dur": 17.02,
+      "end": 29.219,
+      "file": "s2_diagnose.mp3"
+    },
+    {
+      "key": "promise",
+      "start": 29.819,
+      "dur": 19.071,
+      "end": 48.889,
+      "file": "s3_promise.mp3"
+    },
+    {
+      "key": "step1",
+      "start": 49.689,
+      "dur": 28.572,
+      "end": 78.261,
+      "file": "s4_step1.mp3"
+    },
+    {
+      "key": "step2",
+      "start": 79.061,
+      "dur": 27.806,
+      "end": 106.867,
+      "file": "s5_step2.mp3"
+    },
+    {
+      "key": "step3",
+      "start": 107.667,
+      "dur": 22.732,
+      "end": 130.4,
+      "file": "s6_step3.mp3"
+    },
+    {
+      "key": "step4",
+      "start": 131.3,
+      "dur": 24.272,
+      "end": 155.572,
+      "file": "s7_step4.mp3"
+    },
+    {
+      "key": "step5",
+      "start": 156.372,
+      "dur": 28.353,
+      "end": 184.724,
+      "file": "s8_step5.mp3"
+    },
+    {
+      "key": "close",
+      "start": 185.624,
+      "dur": 27.806,
+      "end": 213.43,
+      "file": "s9_close.mp3"
+    }
+  ]
+}

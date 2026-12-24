@@ -1,0 +1,12 @@
+asset_id,type,file,source_url,license,commercial_ok,ai_generated,added_date,used_in_shots,notes
+L01,LIVE still,07_Assets/Live_Clips/L01_door_handle.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,"1, 20","hand over steel door handle, cold side light"
+L02,LIVE still,07_Assets/Live_Clips/L02_eye_macro.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,2,"eye opening macro, rim light"
+L04,LIVE still,07_Assets/Live_Clips/L04_clock_941.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,"8, 10, 11","digital clock 9:41 red LED"
+L06,LIVE still,07_Assets/Live_Clips/L06_one_shoe.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,14,"one shoe being laced, top-down"
+L08,LIVE still,07_Assets/Live_Clips/L08_mirror_hero.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,18,"mirror hero: direct gaze, hard 45deg key"
+L10,LIVE still,07_Assets/Live_Clips/L10_notebook_pen.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,"15, 21, 22","notebook + pen macro"
+L11,LIVE still,07_Assets/Live_Clips/L11_corridor.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,27,"silhouette walking to light"
+L12,LIVE still,07_Assets/Live_Clips/L12_door_open.jpg,generated in-session,AI-GENERATED,review,true,2026-12-24,29,"door opening, light flood, bookend"
+A1,music bed,renders/audio/pilot001_mix.wav,"synthesised with numpy (drone+percussion)",ORIGINAL,true,true,2026-12-24,all,"no third-party samples; 100% original synthesis"
+A2,VO,04_Transcripts_Audio/vo/s1..s9.mp3,"generated with Arena speech (voice-00)",AI-GENERATED-VOICE,review,true,2026-12-24,all,"declared as synthesized narration; human re-record can replace 1:1"
+F1,font,/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf,system package,DejaVu license (free),true,false,2026-12-24,all,"placeholder until the channel's real typeface is measured"

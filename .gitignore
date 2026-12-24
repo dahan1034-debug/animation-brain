@@ -30,3 +30,10 @@ Thumbs.db
 # --- pipeline self-test artifacts ---
 15_Experiments_Pilot/**/*.mp4
 15_Experiments_Pilot/**/probe/frames/
+
+# --- project renders (kept on disk, not in git) ---
+09_Projects/*/renders/*.mp4
+09_Projects/*/renders/stills/*
+04_Transcripts_Audio/vo/*.mp3
+04_Transcripts_Audio/vo/*.wav
+09_Projects/*/renders/audio/*.wav

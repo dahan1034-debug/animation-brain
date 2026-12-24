@@ -55,7 +55,7 @@
 ---
 
 ## [1:55 – 2:22] STEP FOUR — Log the dread — 78 كلمة
-> Step four. Log it. One line, every day. What you avoided, and how long the dread actually lasted. After seven days you will have proof that the fear is shorter than the task. Start tonight: one line, every day. That page becomes a weapon, because you stop trusting the prediction once you have measured it. Discipline is not a mood you wait for. It is a set of numbers you finally believe — and numbers do not negotiate.
+> Step four. Log it. One line, every day. What you avoided, and how long the dread actually lasted. After seven days you will have proof that the fear is shorter than the task. Start tonight. That page becomes a weapon, because you stop trusting the prediction once you have measured it. Discipline is not a mood you wait for. It is a set of numbers you finally believe — and numbers do not negotiate.
 
 **على الشاشة:** جدول 7 صفوف يمتلئ · `MEASURED, NOT FELT`
 **بصرياً:** لقطة حية لدفتر + قلم، ثم موشن يبني الجدول فوق اللقطة (Overlay).
