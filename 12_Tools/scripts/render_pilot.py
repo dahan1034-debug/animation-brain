@@ -91,31 +91,57 @@ def canvas(with_grid=True) -> Image.Image:
 
 
 IMG_CACHE: dict[str, np.ndarray] = {}
+BLUR_CACHE: dict[str, np.ndarray] = {}
+
+# radial mask: sharp centre, soft edges — blends a blurred "background" layer under the
+# sharp foreground, which reads as parallax even from a single still
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_rr = np.sqrt(((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2)
+PARALLAX_MASK = np.clip(1.25 - 0.9 * _rr, 0, 1)[..., None].astype(np.float32)
 
 
-def base_image(name: str) -> np.ndarray:
-    if name not in IMG_CACHE:
+def base_image(name: str, blur: bool = False) -> np.ndarray:
+    cache = BLUR_CACHE if blur else IMG_CACHE
+    if name not in cache:
         im = cv2.cvtColor(cv2.imread(os.path.join(ASSETS, name)), cv2.COLOR_BGR2RGB)
         bh, bw = int(H * 1.18), int(W * 1.18)
         sh, sw = im.shape[:2]
         scale = max(bw / sw, bh / sh)
-        IMG_CACHE[name] = cv2.resize(im, (max(bw, int(sw * scale)), max(bh, int(sh * scale))),
-                                     interpolation=cv2.INTER_AREA)
-    return IMG_CACHE[name]
+        im = cv2.resize(im, (max(bw, int(sw * scale)), max(bh, int(sh * scale))),
+                        interpolation=cv2.INTER_AREA)
+        if blur:
+            im = cv2.GaussianBlur(im, (0, 0), 14)
+        cache[name] = im
+    return cache[name]
 
 
-def ken_burns(name: str, p: float, z0=1.0, z1=1.06, dx=0.0, dy=0.0) -> Image.Image:
-    base = base_image(name)
-    z = z0 + (z1 - z0) * p
+def _crop(base: np.ndarray, z: float, cx_off: float, cy_off: float) -> np.ndarray:
     bh, bw = base.shape[:2]
     cw, ch = bw / z, bh / z
-    cx = bw / 2 + dx * bw * (p - 0.5)
-    cy = bh / 2 + dy * bh * (p - 0.5)
+    cx = bw / 2 + cx_off * bw
+    cy = bh / 2 + cy_off * bh
     x0 = int(min(max(0.0, cx - cw / 2), bw - cw))
     y0 = int(min(max(0.0, cy - ch / 2), bh - ch))
-    crop = base[y0:y0 + int(ch), x0:x0 + int(cw)]
-    out = cv2.resize(crop, (W, H), interpolation=cv2.INTER_LINEAR)
-    return Image.fromarray(out)
+    return base[y0:y0 + int(ch), x0:x0 + int(cw)]
+
+
+def ken_burns(name: str, p: float, z0=1.0, z1=1.06, dx=0.0, dy=0.0,
+              rot=0.0, parallax=False) -> Image.Image:
+    z = z0 + (z1 - z0) * p
+    ox = dx * (p - 0.5)
+    oy = dy * (p - 0.5)
+    fg = cv2.resize(_crop(base_image(name), z, ox, oy), (W, H), interpolation=cv2.INTER_LINEAR)
+    if parallax:
+        bg = cv2.resize(_crop(base_image(name, blur=True), z * 0.94, -ox * 0.4, -oy * 0.4),
+                        (W, H), interpolation=cv2.INTER_LINEAR)
+        f = fg.astype(np.float32)
+        out = bg.astype(np.float32)
+        out += (f - out) * PARALLAX_MASK
+        fg = out.astype(np.uint8)
+    if rot:
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), rot * p, 1.0)
+        fg = cv2.warpAffine(fg, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return Image.fromarray(fg)
 
 
 # --------------------------------------------------------------------------- text
@@ -352,7 +378,8 @@ def S(kind, weight, **kw):
 
 SHOTS = {
     "hook": [
-        S("img", 0.62, img="L01_door_handle.jpg", z=(1.0, 1.07), dx=0.02, countdown=True),
+        S("img", 0.62, img="L01_door_handle.jpg", z=(1.0, 1.07), dx=0.02,
+          rot=0.4, parallax=True, countdown=True),
         S("img", 0.38, img="L02_eye_macro.jpg", z=(1.06, 1.0), dy=-0.02),
     ],
     "diagnose": [
@@ -373,7 +400,8 @@ SHOTS = {
     ],
     "step2": [
         S("step", 0.10, title="STEP TWO", sub="SHRINK THE TASK"),
-        S("img", 0.28, img="L06_one_shoe.jpg", z=(1.0, 1.08), caption="ONE SHOE"),
+        S("img", 0.28, img="L06_one_shoe.jpg", z=(1.0, 1.08), dx=-0.03,
+          rot=0.4, parallax=True, caption="ONE SHOE"),
         S("img", 0.24, img="L10_notebook_pen.jpg", z=(1.06, 1.0), caption="ONE FILE"),
         S("motion", 0.18, fn="scale", label="SHRINK IT"),
         S("type", 0.20, lines=["THE SIZE", "WAS THE ENEMY"], size=96),
@@ -394,11 +422,13 @@ SHOTS = {
         S("step", 0.10, title="STEP FIVE", sub="IDENTITY"),
         S("motion", 0.32, fn="shadows", label="ONE OF THEM MOVES"),
         S("motion", 0.28, fn="vote", label="EVERY TIME YOU WAIT IT OUT"),
-        S("img", 0.30, img="L11_corridor.jpg", z=(1.0, 1.08), caption="NO THIRD OPTION"),
+        S("img", 0.30, img="L11_corridor.jpg", z=(1.0, 1.08), dx=0.02,
+          rot=-0.4, parallax=True, caption="NO THIRD OPTION"),
     ],
     "close": [
         S("type", 0.16, lines=["IT DIES TODAY"], size=132),
-        S("img", 0.36, img="L12_door_open.jpg", z=(1.0, 1.10), caption="DO THE SMALL THING"),
+        S("img", 0.36, img="L12_door_open.jpg", z=(1.0, 1.10), dy=-0.02,
+          rot=0.4, parallax=True, caption="DO THE SMALL THING"),
         S("endcard", 0.48),
     ],
 }
@@ -425,7 +455,8 @@ def render_shot(shot, p, frame_idx, t):
     kind = shot["kind"]
     if kind == "img":
         img = ken_burns(shot["img"], p, *shot.get("z", (1.0, 1.05)),
-                        dx=shot.get("dx", 0.0), dy=shot.get("dy", 0.0))
+                        dx=shot.get("dx", 0.0), dy=shot.get("dy", 0.0),
+                        rot=shot.get("rot", 0.0), parallax=shot.get("parallax", False))
         if shot.get("countdown"):
             n = int(round(90 * (1 - p)))
             img = put_text(img, [f"{n:02d}"], size=200, y=0.22, x=0.885,

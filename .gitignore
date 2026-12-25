@@ -33,7 +33,7 @@ Thumbs.db
 
 # --- project renders (kept on disk, not in git) ---
 09_Projects/*/renders/*.mp4
+!11_Publish_Package/*/preview_720p.mp4
 09_Projects/*/renders/stills/*
-04_Transcripts_Audio/vo/*.mp3
 04_Transcripts_Audio/vo/*.wav
 09_Projects/*/renders/audio/*.wav

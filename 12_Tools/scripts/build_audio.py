@@ -77,7 +77,9 @@ def env_follower(x: np.ndarray, attack=0.02, release=0.35) -> np.ndarray:
     return out
 
 
-def build_music(total_s: float, section_starts: list[float], step1_start: float) -> np.ndarray:
+def build_music(total_s: float, section_starts: list[float], step1_start: float,
+                step5_start: float = None, step5_end: float = None,
+                close_start: float = None) -> np.ndarray:
     n = int(total_s * SR)
     t = np.arange(n) / SR
     music = np.zeros(n)
@@ -120,6 +122,21 @@ def build_music(total_s: float, section_starts: list[float], step1_start: float)
         music[i0:e] += kick[: e - i0]
         k += 1
 
+    # ---- lift: octave-up pad that carries the identity beat (Q-02 fix)
+    if step5_start is not None and step5_end is not None:
+        env = np.clip((t - step5_start) / 3.0, 0, 1) * np.clip((step5_end + 1.5 - t) / 2.5, 0, 1)
+        for f, amp in ((220.0, 0.10), (277.2, 0.05), (329.6, 0.035)):
+            music += env * amp * (1.0 + 0.12 * np.sin(2 * np.pi * 0.11 * t)) * np.sin(2 * np.pi * f * t)
+    # ---- final hit on "it dies today"
+    if close_start is not None:
+        i0 = int(close_start * SR)
+        dur = int(0.9 * SR)
+        if i0 < n:
+            tt = np.arange(dur) / SR
+            hit = np.sin(2 * np.pi * (46 * np.exp(-2.4 * tt) + 26) * tt) * np.exp(-4.2 * tt) * 0.7
+            e = min(n, i0 + dur)
+            music[i0:e] += hit[: e - i0]
+
     # ---- section-based filter: reduce brightness during step3 (mirror beat)
     fade_in = np.clip(t / 2.0, 0, 1)
     fade_out = np.clip((total_s - t) / 4.0, 0, 1)
@@ -147,7 +164,9 @@ def main():
         vo_track[i0:i0 + len(vo)] += vo[: max(0, len(vo_track) - i0)]
 
     starts = [s["start"] for s in timeline]
-    music = build_music(total, starts, timeline[3]["start"]) * 0.16
+    music = build_music(total, starts, timeline[3]["start"],
+                        timeline[7]["start"], timeline[7]["end"],
+                        timeline[8]["start"]) * 0.16
 
     duck = 1.0 - 0.55 * np.clip(env_follower(vo_track) * 6, 0, 1)
     mix = vo_track * 0.95 + music * duck

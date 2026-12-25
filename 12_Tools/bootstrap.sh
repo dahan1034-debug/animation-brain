@@ -8,6 +8,9 @@ set -u
 echo "== 1/3 python media stack (needs pypi.org) =="
 pip3 install -q --break-system-packages --no-input \
   imageio-ffmpeg numpy pillow opencv-python-headless scenedetect yt-dlp 2>&1 | tail -3
+# scenedetect pulls the full opencv-python build, which needs libGL (absent here).
+# force the headless build back on top:
+pip3 install -q --break-system-packages --force-reinstall --no-deps opencv-python-headless 2>&1 | tail -2
 
 echo "== 2/3 verify =="
 python3 - <<'PY'

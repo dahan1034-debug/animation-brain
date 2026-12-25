@@ -8,7 +8,7 @@
 
 | الأداة | الوظيفة | الحالة | الإصدار/المسار | ملاحظة |
 |---|---|---|---|---|
-| `opencv-python-headless` (cv2) | قراءة/فك ترميز الفيديو، k-means للألوان، Canny | ✅ مثبتة ومختبرة | 5.1.0 | النسخة العادية فشلت (`libGL.so.1` غير موجود) → استُبدلت بالـ headless |
+| `opencv-python-headless` (cv2) | قراءة/فك ترميز الفيديو، k-means للألوان، Canny، التدرّج والبارالاكس | ✅ مثبتة ومختبرة | 5.1.0 | `scenedetect` يعيد تثبيت النسخة العادية (تحتاج `libGL`) → `bootstrap.sh` يعيد فرض الـheadless فوقها تلقائياً |
 | `numpy` | حسابات المصفوفات | ✅ | مثبتة | — |
 | `Pillow` (PIL) | Contact Sheets وكتابة timecodes على الصور | ✅ | مثبتة | — |
 | `ffmpeg` (static wheel) | ترميز/قص/تجميع/توليد وسائط | ✅ (بديل) | `imageio-ffmpeg` v9.0.2 | **apt محجوب** (`deb.debian.org` غير متاح) → الحل: الـ wheel الثنائي عبر PyPI |

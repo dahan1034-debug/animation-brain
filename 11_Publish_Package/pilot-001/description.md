@@ -22,12 +22,12 @@ This video gives you one rule that overrides the guess: understand the window, s
 00:00 The 90-second window
 00:12 Why the dread is a prediction, not a weakness
 00:30 The rule
-00:50 Step 1 — The window
-01:19 Step 2 — Shrink the task
-01:47 Step 3 — The mirror
-02:11 Step 4 — The log
-02:36 Step 5 — Identity
-03:05 What happens if you stand still
+00:50 Step 1 — Understand the window
+01:21 Step 2 — Shrink the task
+01:52 Step 3 — Face the one who hesitated
+02:18 Step 4 — Log the dread
+02:42 Step 5 — Become the man who waits
+03:11 What happens if you stand still
 
 If this hit you: write your dread log tonight. One line. That is the whole system.
 
@@ -59,3 +59,16 @@ If this hit you: write your dread log tonight. One line. That is the whole syste
 3. **المقارنة:** نصفان (باب مغلق/مفتوح) + `BEFORE / AFTER` بخط أحادي الوزن 900.
 
 **معيار قبول الغلاف:** يُقرأ على 320px عرض، تباين ≥ 7:1، ≤ 4 كلمات.
+
+
+---
+
+## 7. الأغلفة (جاهزة في `14_Thumbnails/pilot-001/`)
+
+| الملف | الوصف | التقييم |
+|---|---|---|
+| `thumb_A.jpg` | وجه المرآة على الثلث الأيسر (تواصل بصري) + `90s` و `BEFORE YOU QUIT` في الظل على اليمين | **موصى به** — الوجه + رقم كبير + 3 كلمات فقط |
+| `thumb_B.jpg` | مقبض الباب + `90` ضخم + `SECONDS` | بديل A/B — رمزي أكثر، بلا وجه (أقل نقراً عادةً لكنه أنظف) |
+| `thumb_C.jpg` | نصفان: باب مغلق / باب يُفتح + `THE 90-SECOND RULE` | مناسب للنشر الثاني أو للـShorts |
+
+**معايير القبول المقاسة:** كل الثلاثة 1280×720 · نص ≤ 4 كلمات · stroke أسود 6px · تباين ≥ 7:1 · نسخة 320px محفوظة لكل غلاف (`*_320px.jpg`) للتحقق من القراءة على الهاتف.
